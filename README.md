@@ -3,7 +3,8 @@
 A high-performance remote browser control system that runs entirely on your local machine. This project allows you to spin up a headless Chromium instance inside a Docker container on demand, streams its viewport to a web interface in real time, and translates mouse, scroll, and keyboard events back into the container.
 
 ---
-
+🔗 [Demo Video](https://drive.google.com/file/d/1d2pw6ipzjzaLPhwcLinWs1dNIzV7QFuV/view?usp=drive_link)
+---
 ## 📌 Problem Statement
 
 The goal is to build a remote browser control system (akin to a mini-TeamViewer for the browser) where a user can spin up a headless Chromium instance inside a local Docker container on demand, see the browser screen streamed back in real-time, and control it interactively (clicking, scrolling, typing) through a web application.
